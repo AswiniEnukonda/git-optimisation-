@@ -1,4 +1,4 @@
-# git-optimisation-
+
 here i tried to make my git hub profile look better
 # 💫 About Me:
 <br>🚀 Python Full Stack Developer | Application Support Enthusiast  <br>🎓 B.Tech in Computer Science & Engineering (Distinction, 2025)  <br>💻 Skilled in Python, SQL, Flask, FastAPI, React, Docker, Kubernetes, CI/CD, AWS  <br><br>🔹 Built ARTS.COM – a functional e-commerce website for handmade arts using Python Full Stack  <br>🔹 Experienced in troubleshooting workflows, optimizing CI/CD pipelines, and SaaS application support  <br>🔹 Passionate about cloud deployment, supply chain solutions, and techno-functional roles in banking domain  <br><br>📂 Explore my projects: github.com/AswiniEnukonda  <br>🌱 Constantly learning & adapting | Open to collaboration & innovation<br>
